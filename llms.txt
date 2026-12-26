@@ -1,0 +1,14 @@
+# Best Compare
+
+> Independent comparison guides for streaming services, devices, features, pricing, and viewing options.
+
+Canonical site: https://best-compare.github.io/
+Comparison page: https://best-compare.github.io/happytouse/
+Last updated: 2026-12-26
+
+## Main page
+- [CineHD vs Netflix vs Google TV: Full Comparison](https://best-compare.github.io/happytouse/): Features, video quality, content libraries, device support, pricing, and viewing recommendations.
+
+## Notes
+- Information is presented for general comparison.
+- Plan details, libraries, and device support can change; verify current details with each provider.
